@@ -1,5 +1,7 @@
 # ChatGPT充值/代充 | Codex 接码 | 支付宝/微信支付 | ChatGPT Plus ¥128/月 | Gemini Pro ¥138/月 | Gemini 支持反重力 Google Antigravity | 开发票 | 梯子、翻墙、科学上网、Clash
 
+**[机场推荐项目｜初云与 Flybit 套餐对比及客户端下载](https://github.com/jiangliheng/jichang-pure-tizi-vpn)**
+
 ## ChatGPT 价格
 
 通过兑换码的方式，帮你在**你自己的 ChatGPT 账号**上升级订阅，无需提供账号密码。直接用支付宝 / 微信付款就行。
@@ -39,7 +41,8 @@
 | 购买站 | 选商品、付款、拿兑换码和订单说明 | [catfk.com/shop/1RMPJ31P](https://catfk.com/shop/1RMPJ31P) |
 | GPT 兑换站 | 按订单说明兑换对应套餐 | [crarook.svipai.cc](https://crarook.svipai.cc) |
 | 售后微信 | 兑换问题、订单进度、开发票都加这个 | **crarook** |
-| 机场 | 全平台支持、千兆机场 | [https://cy.cyoo.top/](https://cy.cyoo.top/) |
+| 初云机场（首选） | 支持全平台，标准版提供千兆带宽 | [jc.crarook.top](https://jc.crarook.top/) |
+| Flybit 机场（备用） | 可选不限时流量包，适合偶尔使用 | [jc.crarook.top/flybit](https://jc.crarook.top/flybit) |
 
 CDK 就是兑换码。付款后请把订单号和兑换码存好，售后直接加微信 **crarook** 找我们，或走订单里的客服入口。
 
